@@ -1,6 +1,6 @@
 from selenium.webdriver.common.by import By
 from pages.base_page import BasePage
-
+# this class describes all the page objects of login
 class LoginPage(BasePage):
 
     USERNAME = (By.ID, "user-name")
